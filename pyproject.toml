@@ -23,7 +23,7 @@ files = ["."]
 exclude = ["^\\.venv/", "^web/"]
 
 [[tool.mypy.overrides]]
-module = ["docxtpl", "pypdfium2"]
+module = ["docform", "pypdfium2"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]
